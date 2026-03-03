@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Rafsan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="/global.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="navbar__container">
+            <a href="/" class="navbar__brand">Rafsan</a>
+            <button class="navbar__toggle" id="navbarToggle">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <nav id="navbarMenu" class="navbar__menu">
+                <ul class="navbar__list">
+                    <li class="navbar__item"><a href="/coming-soon" class="navbar__link">My Work</a></li>
+                    <li class="navbar__item"><a href="/coming-soon" class="navbar__link">My Hobbies</a></li>
+                    <li class="navbar__item"><a href="/about" class="navbar__link">About me</a></li>
+                    <li class="navbar__item navbar__item--cta">
+                        <a href="/contact" class="navbar__link navbar__link--cta" data-text="Get in Touch">Get in Touch</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Contact Content -->
+    <main class="main-content">
+        <div class="contact-card">
+            <div class="contact-avatar">👋</div>
+            
+            <h1 class="contact-title">Let's Talk</h1>
+            <p class="contact-subtitle">I'm currently open to new offers.</p>
+
+            <!-- Name -->
+            <div class="info-group">
+                <span class="info-label">Name</span>
+                <span class="info-value">Rafsan Jany Shad</span>
+            </div>
+
+            <!-- Phone -->
+            <div class="info-group">
+                <span class="info-label">Phone</span>
+                <!-- Uses 'tel:' protocol to open phone dialer on mobile -->
+                <a href="tel:+1234567890" class="info-value">+358442462934</a>
+            </div>
+
+            <!-- Email -->
+            <div class="info-group">
+                <span class="info-label">Email</span>
+                <span class="info-value">mr.rafsanofficials@gmail.com</span>
+            </div>
+
+            <!-- Smart Email Button 
+                 Replace 'hello@rafsan.com' with your actual email.
+                 You can also add '?subject=Project Inquiry' to pre-fill the subject line.
+            -->
+            <a href="mailto:mr.rafsanofficials@gmail.com?subject=Project Inquiry&body=Hi Rafsan, I'd like to discuss a project..." class="btn-email-me">
+                Email Me ✉️
+            </a>
+
+        </div>
+    </main>
+</body>
+</html>

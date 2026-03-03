@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <script src="script.js" defer></script>
+    
+    <!-- FIX: Load Font Awesome via standard Link tag instead of @import -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="/global.js" defer></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="navbar__container">
+            <a href="/" class="navbar__brand" id="brandName">Rafsan</a>
+            <button class="navbar__toggle" id="navbarToggle">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <nav id="navbarMenu" class="navbar__menu">
+                <ul class="navbar__list">
+                    <li class="navbar__item"><a href="/coming-soon" class="navbar__link">My Work</a></li>
+                    <li class="navbar__item"><a href="/coming-soon" class="navbar__link">My Hobbies</a></li>
+                    <li class="navbar__item"><a href="/about" class="navbar__link">About me</a></li>
+                    <li class="navbar__item navbar__item--cta">
+                        <a href="/contact" class="navbar__link navbar__link--cta" data-text="Get in Touch">Get in Touch</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="profile-header">
+            <h1 class="profile-name">Rafsan Jany Shad</h1>
+            <p class="profile-role">Robotics & AI Student | Full-Stack Enthusiast | Community Builder</p>
+        </div>
+        
+        <div class="bio-section">
+            <p>
+                I am currently pursuing a Bachelor's degree in <span class="highlight">Information and Communication, Robotics</span> at Hamk University in Finland. My technical passion for coding and web development started back in 2020.
+            </p>
+            <p>
+                I first dove into programming by learning <span class="python-word">Python</span> and quickly moved into Linux environments, exploring bash scripting and network security with <span class="kali-word" id="kaliTrigger">Kali Linux</span>.
+            </p>
+            <p>
+                Beyond my studies and technical pursuits, I am a dedicated <span class="highlight">community partner</span>. My interest in KDrama and Anime led me to events where I successfully joined the community panel for <strong>"Bangakun,"</strong> one of the largest communities in Bangladesh (150k+ members).
+            </p>
+            <p>
+                Now based in Finland, I am focused on the future intersection of <span class="highlight">Robotics and AI</span>. I leverage a diverse background—from technical hacking skills to creative design—to tackle complex challenges.
+            </p>
+        </div>
+        
+        <div class="social-container">
+            <!-- First Line: mrrafsan0 -->
+            <div class="social-row">
+                <a href="https://instagram.com/mrrafsan0" target="_blank" title="Instagram (mrrafsan0)"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/mrrafsan0" target="_blank" title="X (mrrafsan0)"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://github.com/mrrafsan0" target="_blank" title="GitHub (mrrafsan0)"><i class="fab fa-github"></i></a>
+                <a href="https://facebook.com/mrrafsan0" target="_blank" title="Facebook (mrrafsan0)"><i class="fab fa-facebook"></i></a>
+                <a href="https://youtube.com/@mrrafsan0" target="_blank" title="YouTube (mrrafsan0)"><i class="fab fa-youtube"></i></a>
+            </div>
+            
+            <!-- Second Line: raf_is_rough -->
+            <div class="social-row">
+                <a href="https://instagram.com/raf_is_rough" target="_blank" title="Instagram (raf_is_rough)"><i class="fab fa-instagram"></i></a>
+                <a href="https://facebook.com/raf_is_rough" target="_blank" title="Facebook (raf_is_rough)"><i class="fab fa-facebook"></i></a>
+                <a href="https://tiktok.com/raf_is_rough" target="_blank" title="TikTok (raf_is_rough)"><i class="fab fa-tiktok"></i></a>
+                <a href="https://youtube.com/@raf_is_rough" target="_blank" title="YouTube (raf_is_rough)"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
